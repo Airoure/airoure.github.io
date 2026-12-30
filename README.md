@@ -52,3 +52,9 @@ npm run preview
 - 在 `site.json` 修改首页昵称、简介和 GitHub 地址。
 - 在 `projects.json` 数组中复制一条项目记录，用英文逗号分隔。修改 `title`、`description`、`tags` 和 `url`（完整的 HTTP 或 HTTPS 链接）。列表按文件顺序展示。
 - 运行 `npm run build` 并刷新本地预览。文章仍按上面的 Markdown 流程添加。
+
+## AI 雷达
+
+首页的 `/#radar` 使用浏览器直接访问 [AIHOT REST API](https://aihot.news/agent?tab=api)，无需密钥或大模型。进入附近时加载精选，其他栏目点击时加载。当前页面中每个栏目一分钟内复用结果，刷新按钮冷却后可重新读取。网络异常时可以通过区块底部的链接访问来源。
+
+接口路径和展示数量在 `src/assets/radar.js` 中维护。保留原文和 AIHOT 链接，按[公开使用规则](https://aihot.news/terms)用于个人非商业展示。商业化、公开镜像或批量再分发前需另行取得授权。

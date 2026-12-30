@@ -1,8 +1,6 @@
 try {
   const saved = localStorage.getItem("airoure-theme");
-  document.documentElement.dataset.theme =
-    saved ||
-    (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.dataset.theme = saved || "dark";
 } catch {
   document.documentElement.dataset.theme = "light";
 }

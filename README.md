@@ -1,8 +1,8 @@
-# airoure 的博客
+# airoure 的个人网站
 
 AI 爱好者 · 程序员。网站地址：https://airoure.github.io/
 
-静态博客，文章保存在 `articles/` 的 Markdown 文件中。推送到 `main` 后，GitHub Actions 自动构建并部署到 GitHub Pages。支持正文搜索、标签筛选、深浅色模式、RSS 和移动端浏览。
+静态个人网站，文章保存在 `articles/` 的 Markdown 文件中。推送到 `main` 后，GitHub Actions 自动构建并部署到 GitHub Pages。支持正文搜索、标签筛选、深浅色模式、RSS 和移动端浏览。
 
 ## 写一篇文章
 
@@ -46,3 +46,9 @@ npm run preview
 - `dist/`：生成的网站，本地忽略，由工作流构建。
 
 文章 Markdown 仅供站长自己编写，支持原始 HTML，请勿将不可信外部文稿直接作为源文件发布。本站没有服务器端数据库或登录功能。
+
+## 更新个人主页
+
+- 在 `site.json` 修改首页昵称、简介和 GitHub 地址。
+- 在 `projects.json` 数组中复制一条项目记录，用英文逗号分隔。修改 `title`、`description`、`tags` 和 `url`（完整的 HTTP 或 HTTPS 链接）。列表按文件顺序展示。
+- 运行 `npm run build` 并刷新本地预览。文章仍按上面的 Markdown 流程添加。
